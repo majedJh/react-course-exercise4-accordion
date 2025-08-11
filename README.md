@@ -1,6 +1,8 @@
 # By MHD Majed Aljajeh
 
-Although this is just a small accordion but I thought it might be cool to upload it. Helped me practice react states more.
+(Done following the tutorial in Jonas Schmidttmann react course on Udemy).
+
+Although this is just a small accordion but I thought it might be cool to upload it. Helped me practice React states more.
 
 # Getting Started with Create React App
 
